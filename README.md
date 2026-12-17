@@ -24,6 +24,17 @@ Author of the tests: Morgunova, T. V. Training and control tests in orienteering
 #Who supports the project? I do it on my own from time to time. But not constantly.
 
 In short# Quest_1: You can freely take orienteering tests. The author of the tests is T. V. Morgunova, 2008. It is 35t.
+#The essence The test is specifically graphical and assesses understanding of the conventional signs used in orienteering.
+
+#Windows installation: download the file https://github.com/RusSun/Pro_2g-e_Quest_1/blob/main/test.exe
+Run and use as intended: “Take the test”.
+
+Start: click on the Triangle on the form, and the test will begin.
+Interface: click on the pictures and make a choice.
+If there is an error, return by clicking on the picture again to go back.
+If done correctly, you will be given a choice between two options.
+"Правильно" -“Correct” is the right choice.
+"Не правильно" -“Incorrect” is the wrong choice.
 
 #What is the project useful for?
 
