@@ -18,6 +18,7 @@ This was written using the KOL.PAS library.
 
 #Author of test of orienteering: 
 Author of the tests: Morgunova, T. V. Training and control tests in orienteering: a teaching and methodological guide / T. V. Morgunova. - Moscow: Sovetsky Sport, 2008. Printed edition.
+https://github.com/RusSun/Pro_2g-e_Quest_1/blob/main/35t.jpg
 
 #help You can get help via email at famrus@mail.ru. My help - depends on what we’re talking about — it’s up to me to decide. I’ll do my best to help you. (within the scope of this topic)
 
