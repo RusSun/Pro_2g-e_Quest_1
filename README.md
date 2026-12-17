@@ -30,12 +30,19 @@ In short# Quest_1: You can freely take orienteering tests. The author of the tes
 #Windows installation: download the file https://github.com/RusSun/Pro_2g-e_Quest_1/blob/main/test.exe
 Run and use as intended: “Take the test”.
 
+#The essence The test is specifically graphical and assesses understanding of the conventional signs used in orienteering.
+
 Start: click on the Triangle on the form, and the test will begin.
 Interface: click on the pictures and make a choice.
 If there is an error, return by clicking on the picture again to go back.
 If done correctly, you will be given a choice between two options.
 "Правильно" -“Correct” is the right choice.
 "Не правильно" -“Incorrect” is the wrong choice.
+
+14 correct answers make up a complete quest.
+Of course, you can also answer “incorrectly.” Then there will be a column for incorrect answers.
+The quest ends with the message Финиш “finish” and a round symbol that signifies the finish.
+By clicking on it, you can complete the quest — the app will finish its work.
 
 #What is the project useful for?
 
