@@ -1,0 +1,30 @@
+Repository name Pro_2g-e_Quest_1
+--------------------------------------------------------------------------------------------------------------------
+Description
+Quest of orienteering. Author T. V. Morgunova. Moscow: Sovetsky Sport, 2008. Printed edition. Quest_1-35
+--------------------------------------------------------------------------------------------------------------------
+https://vk.ru/wall-24428412_9526?ysclid=mxr8wngkj7148012096
+https://www.sinref.ru/000_uchebniki/04600_raznie_9/640_Testy_po_sportivnomu_orientirovaniyu_2020/001.htm
+
+RusSun/Pro_2g-e_Quest_1
+#Preface
+RusSun created data: 10 июля 2026 в 09:58. (После тестов)
+
+Standalone version.
+
+This was written using the KOL.PAS library.
+
+#Key Objects Library Autor: vl-kladov https://sourceforge.net/u/vl-kladov/profile/ #sources: https://sourceforge.net/projects/keyobjectslibrary/
+
+#Author of test of orienteering: 
+Author of the tests: Morgunova, T. V. Training and control tests in orienteering: a teaching and methodological guide / T. V. Morgunova. - Moscow: Sovetsky Sport, 2008. Printed edition.
+
+#help You can get help via email at famrus@mail.ru. My help - depends on what we’re talking about — it’s up to me to decide. I’ll do my best to help you. (within the scope of this topic)
+
+#Who supports the project? I do it on my own from time to time. But not constantly.
+
+In short# Quest_1: You can freely take orienteering tests. The author of the tests is T. V. Morgunova, 2008. It is 35t.
+
+#What is the project useful for?
+
+"Everyone decides for themselves." - Everyone finds meaning on their own.
