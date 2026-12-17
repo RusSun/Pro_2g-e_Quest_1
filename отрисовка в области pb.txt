@@ -1,0 +1,8 @@
+JPG := NewJpeg;
+JPG.Bitmap := NewBitmap(1, 1);
+jpg.LoadFromFile('blank.jpg');
+//jpg.LoadFromFile('pdd-01-02.jpg');
+
+jpg.LoadFromFile('Старт.jpg');
+
+form.Add2AutoFree(JPG);

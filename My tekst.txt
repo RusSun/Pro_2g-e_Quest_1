@@ -1,0 +1,35 @@
+program test;
+
+{$R Form1_Toolbar1.res}
+
+form:=NewForm(Applet,'Программа тестирования').SetClientSize( 725,494 ).centeronparent; //SetPosition(301, 140)
+Toolbar1 := NewToolbar( form, caTop, [tboFlat], LoadMappedBitmapEx( form, hInstance, 'FORM1_TBBMP5000', [ clFuchsia, Color2RGB( clBtnFace ) ] ), [ '', '', '-', '' ], [ 0, 1, -2, 2 ] ).SetAlign ( caTop );
+toolbar1.TBButtonEnabled[1 ]:=false;
+
+QuestionLabel := NewLabel( Form, '' ).SetPosition( 8, 38 ).SetSize( 505, 63 ).MakeWordWrap;
+//QuestionLabel.Color := clGray;
+QuestionLabel.SetAlign ( caTop );
+
+procedure DoPaint(Dummy: Pointer;Sender: PControl; DC: HDC );
+begin
+
+if PicNamePuth <> '' then  exit else
+begin
+jpg.LoadFromFile(PicNamePuth);
+SetStretchBltMode(PB.Canvas.Handle,MAXSTRETCHBLTMODE);
+//Jpg.StretchDraw(Sender.Canvas.Handle, Sender.ClientRect);
+Jpg.Draw(Sender.Canvas.Handle,0,0);
+end;
+end;
+
+PB:=NewPaintbox(Form).SetClientSize(725,272).SetAlign ( caTop );
+//PB.BoundsRect:=MakeRect(0,10,300,210);
+PB.OnPaint:= TOnPaint( MakeMethod( nil, @DoPaint));
+//PB.Text:='Вопрос без рисунка';
+JPG := NewJpeg;
+JPG.Bitmap := NewBitmap(1, 1);
+jpg.LoadFromFile('blank.jpg');
+//jpg.LoadFromFile('pdd-01-02.jpg');
+
+form.Add2AutoFree(JPG);
+PB.Visible:= False;

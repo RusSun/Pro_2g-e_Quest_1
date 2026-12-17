@@ -1,0 +1,53 @@
+program Project1;
+uses
+  windows,
+  kol,
+  JpegObj;
+
+{$R *.RES}
+var
+ Form,
+ PB:pControl;
+ Jpg: pJpeg;
+///////////////////////////////////////////////////////////
+procedure DrawPaint( Dummy: Pointer; Sender: PControl; DC: HDC );
+begin
+//PB.Transparent:=true;
+jpg.Draw(PB.Canvas.Handle,0,0);
+//Jpg.bitmap.DrawTransperent(dc, x, y, $ff00ff)
+//jpg.DrawTransparent(PBox.Canvas.Handle, 0, 0, jpg.Width, jpg.Height, $DC7E5A );
+
+ {//получаем контекст устройства (Device Context)
+DC:=GetWindowDC(GetDesktopWindow);
+//устанавливаем прозрачность
+SetBkMode(dc,transparent);
+
+//освобождаем контекст
+ReleaseDC(GetDesktopWindow,dc);
+}
+end;
+
+procedure Show( Dummy : Pointer; Sender: PControl );
+begin
+ jpg := NewJpeg;
+ jpg.LoadFromFile('Znachok3.jpg');
+
+              if PB = nil then begin
+ PB := NewPaintBox(form);
+ PB.OnPaint := TOnPaint( MakeMethod( nil, @DrawPaint ) );
+                                end;
+ PB.Width := jpg.Width ;
+ PB.Height:= jpg.Height;
+ PB.SetPosition(20,30);
+end;
+begin
+ Applet := NewApplet('проба jpg');
+ Form := NewForm(Applet,'название формы').SetSize(230,150);
+ Form.CenterOnParent; // размещаем наше окно посередине экрана 
+Form.Font.FontName := 'MS Sans Serif';
+ Form.Font.FontHeight := 9;
+
+Form.onShow :=  TOnEvent(MakeMethod(nil,@Show));
+run(Applet);
+
+end.

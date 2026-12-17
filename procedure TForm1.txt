@@ -1,0 +1,30 @@
+{procedure TForm1.BtnClick(Sender: PObj);
+//var ResStream: PStream;
+
+begin
+ ResStream := NewMemoryStream;
+ Resource2Stream(ResStream, Hinstance,pchar('2F'),'RCD');
+ ResStream.Position := 0;
+// JPG.LoadFromStream(ResStream);
+ jpg.LoadFromFile('Листья пальмы.jpg');
+ ResStream.Free;
+ PB.Invalidate;
+end; }
+
+var   ResStream: PStream;
+FindHandle: THandle;
+
+ ResStream := NewMemoryStream;
+
+FindHandle := FindResource(HInstance, pchar('1N'),'PIC');
+ ResStream.Position := 0;
+
+JPG.Draw(PB.Canvas.Handle,330,5);
+//jpg.LoadFromFile('Старт1.jpg');
+
+ JPG.LoadFromStream(ResStream);
+
+   ResStream.Free;
+    PB.Invalidate;
+
+jpg.LoadFromFile('Старт1.jpg');
