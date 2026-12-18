@@ -45,6 +45,9 @@ Of course, you can also answer “incorrectly.” Then there will be a column fo
 The quest ends with the message Финиш “finish” and a round symbol that signifies the finish.
 By clicking on it, you can complete the quest — the app will finish its work.
 
+#No AI used.
+This project is a manual effort.
+
 #What is the project useful for?
 
 "Everyone decides for themselves." - Everyone finds meaning on their own.
