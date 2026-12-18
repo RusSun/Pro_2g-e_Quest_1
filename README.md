@@ -51,3 +51,5 @@ This project is a manual effort.
 #What is the project useful for?
 
 "Everyone decides for themselves." - Everyone finds meaning on their own.
+
+https://github.com/RusSun/Ruslan/blob/main/README.md
